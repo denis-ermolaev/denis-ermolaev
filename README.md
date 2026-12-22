@@ -57,14 +57,10 @@
 
 ```text
 💬 Programming Languages: 
-Markdown                 58 mins             ███████████░░░░░░░░░░░░░░   43.67 % 
-Python                   49 mins             █████████░░░░░░░░░░░░░░░░   36.78 % 
-Docker                   14 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
-Other                    8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
-YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Python                   38 mins             █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-orientask-backend        2 hrs 15 mins       █████████████████████████   100.00 % 
+orientask-backend        38 mins             █████████████████████████   100.00 % 
 ```
 
 

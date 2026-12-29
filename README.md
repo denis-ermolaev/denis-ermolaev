@@ -57,10 +57,11 @@
 
 ```text
 💬 Programming Languages: 
-No Activity Tracked This Week
+Python                   1 hr 28 mins        ████████████████████████░   97.94 % 
+Other                    1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+orientask-backend        1 hr 30 mins        █████████████████████████   100.00 % 
 ```
 
 
